@@ -4,7 +4,7 @@
     "type": "kirby-plugin",
     "license": "MIT",
 	"homepage": "https://github.com/plain-solutions-gmbh/",
-    "version": "2.0.0",
+    "version": "2.0.1",
 	"authors": [
 		{
 			"name": "Roman Gsponer",
@@ -13,6 +13,9 @@
 	],
 	"require": {
 		"getkirby/composer-installer": "^1.1"
+	},
+	"conflict": {
+		"getkirby/cms": "<6.0"
 	},
 	"extra": {
 		"title": "Column Block",
